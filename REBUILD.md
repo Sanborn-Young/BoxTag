@@ -1,6 +1,6 @@
 # Rebuilding BoxTag
 
-Start with the [two workflows](README.md#two-ways-to-start). This is a specification for a new implementation. The version numbers identify the combination used for the original build. Verify the interfaces again if you change versions.
+Start with the [two workflows](README.md#two-ways-to-start) and the [screenshots in the user guide](User_Guide.md). This is a specification for a new implementation. The version numbers identify the combination used for the original build. Verify the interfaces again if you change versions.
 
 ## What the person building it supplies
 
@@ -15,7 +15,7 @@ The developer can work with a disposable Homebox account. Enter the real credent
 
 ## A starting prompt for a coding assistant
 
-> Read both Markdown files in this repository. Build a sideloadable Android client for the two BoxTag workflows. Inspect the Zebra library I supply and the API for my Homebox version. Tell me about any incompatible interfaces before substituting another operation. Keep the Homebox client, reader control and screen logic separate so each can be tested independently. Make the server address configurable and follow the HTTPS policy below. Test against a disposable Homebox instance with synthetic records and simulated radio events. Report exactly what you verified and give me the remaining checks for the physical reader. Keep the resulting project and credentials private.
+> Read README.md, User_Guide.md and REBUILD.md. Use the screenshots in the user guide to check the two starting choices, filters and control defaults. Build a sideloadable Android client for the two BoxTag workflows. Inspect the Zebra library I supply and the API for my Homebox version. Tell me about any incompatible interfaces before substituting another operation. Keep the Homebox client, reader control and screen logic separate so each can be tested independently. Make the server address configurable and follow the HTTPS policy below. Test against a disposable Homebox instance with synthetic records and simulated radio events. Report exactly what you verified and give me the remaining checks for the physical reader. Keep the resulting project and credentials private.
 
 ## Homebox interface
 
