@@ -62,7 +62,7 @@ The meter measures relative signal strength. A metal shelf, a change in angle or
 
 ## Does everyone need a home server and a certificate?
 
-**You need a reachable Homebox instance to look up new records or save an EPC.** It can run in Docker, on another computer or on a hosted service you control. Running it at home was my choice. The phone needs the final HTTPS address and a credential for that installation.
+**You need a reachable Homebox instance to look up new records or save an EPC.** It can run in Docker, on another computer or on a hosted service you control. However, I run it in Docker, which seems to be the most clear and popular choice.  So, if it is in Docker, you are going to need to reach it. The phone needs the final HTTPS address and a credential for that installation.  For a lot of reasons, the center of my Homebox install is an Android (or actually many) Android phone(s).  Because it is in Docker, you can get to it through any PC web browser, but generally, you want to take photos of your stuff, and you might as well use your phone to get a one stop shop.  However, this means your phone needs to go to the Docker container from a different IP address, and this brings up a secure connection ensures smooth handoffs.  So you need to have a cert.
 
 The certificate lets the phone verify the server’s identity. The API key lets Homebox identify the account making the request. A valid API key cannot fix an untrusted certificate.
 
