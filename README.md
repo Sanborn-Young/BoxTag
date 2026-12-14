@@ -16,7 +16,7 @@ Those two jobs dictated the design. The [illustrated user guide](User_Guide.md) 
 
 I had the reader, the Homebox installation and the printed labels. I obtained the [Zebra RFID Reader SDK for Android](https://www.zebra.com/us/en/support-downloads/software/rfid-software/rfid-sdk-for-android.html) and supplied it to Codex, along with my Homebox version, a sample label and a sketch of the screens. Codex inspected the supplied library, built the Android client around it and tested the Homebox side against a temporary installation.
 
-The part I want to preserve here is why we made particular choices, where the two systems meet and how to tell whether a new implementation works. The Android project can change as the tools change. The [rebuild guide](REBUILD.md) gives a developer or coding assistant the interfaces, decision rules and tests to build a version for another installation.
+The next section lays out the architecture, and this is the important stuff.  The Android project can change as the tools change. The [rebuild guide](REBUILD.md) gives a developer or coding assistant the interfaces, decision rules and tests to build a version for another installation.
 
 **If you want to build one, get the SDK from Zebra yourself.** Give your builder access to the library in your own development environment. You’ll also need the reader, compatible tags and a way to reach your own Homebox server. The SDK, Android project, installer and credentials stay out of this repository.
 
