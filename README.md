@@ -10,7 +10,7 @@ There’s a second problem. If I’m adding RFID stickers to boxes that are alre
 
 Those two jobs dictated the design. The [illustrated user guide](User_Guide.md) shows what you see on the phone, from picking a box to following its signal.
 
-**You’ll need to be comfortable sideloading an Android app.** BoxTag runs from a signed APK that you or someone you trust builds and installs outside Google Play. This repository contains the design, screenshots and instructions. There’s no APK to download here.
+**You’ll need to be comfortable sideloading an Android app.** BoxTag runs from a signed APK that you or someone you trust builds and installs outside Google Play. This repository contains the design, screenshots and instructions. There’s no APK to download here.  So, you will need to go to Zebra, pull their SDK, and feed it to your AI coder.  Conceivable, you could have it do it from scratch, but the Zebra folks have a solid SDK, so I would highly suggest starting from a proven base.
 
 ## Why publish the design?
 
