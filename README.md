@@ -18,7 +18,7 @@ I had the reader, the Homebox installation and the printed labels. I obtained th
 
 The next section lays out the architecture, and this is the important stuff.  The Android project can change as the tools change. The [rebuild guide](REBUILD.md) gives a developer or coding assistant the interfaces, decision rules and tests to build a version for another installation.
 
-**If you want to build one, get the SDK from Zebra yourself.** Give your builder access to the library in your own development environment. You’ll also need the reader, compatible tags and a way to reach your own Homebox server. The SDK, Android project, installer and credentials stay out of this repository.
+**If you want to build one, get the SDK from Zebra yourself.** Give your builder access to the library in your own development environment. You’ll also need the reader, compatible tags and a way to reach your own Homebox server. 
 
 ## One number connects the two systems
 
@@ -34,7 +34,7 @@ flowchart TB
     homebox <--> db[("Homebox database")]
 ```
 
-The phone uses the Zebra SDK to operate the reader and the Homebox API to read and update inventory. Homebox handles the database. There’s no separate RFID database to maintain, no Homebox modification and no AI service involved when you use the app. If you remove BoxTag from the phone, the EPCs remain in Homebox.
+The phone uses the Zebra SDK to operate the reader and the Homebox API to read and update inventory. Homebox handles the database. There’s no separate RFID database to maintain, no Homebox modification and no AI service involved when you use the app. If you remove BoxTag from the phone, the EPCs remain in Homebox.  Basically, this is just another frontend to the Homebox backend, which makes it pretty simple.  
 
 For example, suppose the label says **0042 Box of plumbing fittings**. The three identifiers have different jobs.
 
@@ -84,3 +84,7 @@ For a private LAN, one option is to use a domain you control, point the name at 
 The reference build used Android 10 or later, [Homebox 0.27.1](https://github.com/sysadminsmedia/homebox/releases/tag/v0.27.1) and [Zebra SDK 2.0.5.292](https://techdocs.zebra.com/dcs/rfid/android/2-0-5-292/guide/about/). The app passed 19 automated tests. Separate tests used a disposable Homebox server with 219 inventory records and a later set of 26 tagged records. They covered duplicate names, replaced or removed tags, existing custom fields and the relationship between a box and its contents.
 
 The automated tests simulated reader events. Bluetooth behavior, trigger timing, battery reporting and useful power settings still need checks with the actual reader and tags. The [rebuild guide](REBUILD.md) separates the software tests from the hardware checks.
+
+## AI Note
+
+For the git, I did the outline, but AI types a lot of my verbiage.  Unfortunately, sometimes you get that weird AI sh*t that says obvious stuff in a super complicated way.  Sorry if I've missed something and file a bug report if you read something and it doesn't make sense.  Probably just some incomprensible AI overhead.  However, if you design to this guide, I think you'll like the result.  
